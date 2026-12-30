@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+clusters_resultados.csv
+resumo_clusters.csv
